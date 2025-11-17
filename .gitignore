@@ -1,0 +1,61 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Django ---
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.sqlite3-journal
+
+# --- Entorno virtual ---
+env/
+envDjango/
+venv/
+.venv/
+
+# --- Archivos de sistema ---
+.DS_Store
+Thumbs.db
+
+# --- VS Code ---
+.vscode/
+.idea/
+
+# --- Migraciones (si NO quieres subirlas) ---
+# */migrations/
+# excepto __init__
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# --- Archivos de test ---
+.coverage
+.tox/
+coverage/
+
+# --- Compilaciones ---
+*.egg-info/
+dist/
+build/
+
+# Entornos virtuales
+envDjango/
+env/
+venv/
+.venv/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Archivos de Django
+*.sqlite3
+*.log
+
+# VSCode
+.vscode/
